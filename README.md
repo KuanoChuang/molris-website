@@ -54,4 +54,7 @@ GitHub 單檔上限 100 MB，推得上去，但會讓 clone 變慢。
 npm run build:pages
 ```
 
-會重新產生整個資料夾（舊的會先清掉）。
+產物會直接覆蓋這個資料夾，但 `.git` 保留——版本紀錄與 remote 都不會動，
+GitHub Desktop 會顯示變更，commit + push 即可，不用重新 clone 或搬檔案。
+
+放在別的位置的話用參數指定：`npm run build:pages -- "<資料夾路徑>"`
