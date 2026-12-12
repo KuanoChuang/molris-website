@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <title>Molris 默瑞思</title>
+    <script>
+      // GitHub Pages 沒有伺服器端轉址，/msa 這種網址會直接 404。
+      // 這裡把它改寫成 /?/msa 跳回首頁，index.html 載入時再用 history 還原，
+      // 使用者只會看到網址列閃一下。pathSegmentsToKeep：專案站 1、根站 0。
+      var pathSegmentsToKeep = 1;
+      var l = window.location;
+      l.replace(
+        l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
+        l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+        l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+        (l.search ? '&' + l.search.slice(1) : '') +
+        l.hash
+      );
+    </script>
+  </head>
+  <body></body>
+</html>
