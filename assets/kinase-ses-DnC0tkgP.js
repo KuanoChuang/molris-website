@@ -1,0 +1,1 @@
+var e=new URL(`kinase-ses-ByeY9Gfc.glb`,import.meta.url).href;export{e as t};
