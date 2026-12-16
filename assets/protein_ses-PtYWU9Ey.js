@@ -1,0 +1,1 @@
+var e=new URL(`protein_ses-RD-Tjc7_.glb`,import.meta.url).href;export{e as t};
